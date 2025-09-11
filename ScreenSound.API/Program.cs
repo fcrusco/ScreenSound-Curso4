@@ -49,3 +49,6 @@ app.UseSwagger();
 app.UseSwaggerUI();
 
 app.Run();
+
+// Necessário para o WebApplicationFactory em testes de integração
+public partial class Program { }
